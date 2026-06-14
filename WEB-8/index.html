@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Титкин Степан, 241-351, ЛР №8</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <img src="https://mospolytech.ru/upload/medialibrary/5fa/Logo_Polytech_rus_main.jpg" 
+                 alt="Логотип" class="logo">
+            <div class="student-info">
+                Титкин Степан, 241-351<br>
+                Лабораторная работа №8
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="content-wrapper">
+            <h2>Анализатор текста</h2>
+            
+            <form action="result.php" method="post">
+                <div class="form-group">
+                    <label for="text-input">Введите текст для анализа:</label>
+                    <textarea id="text-input" name="data" rows="10" placeholder="Введите текст на русском или английском языке..."></textarea>
+                </div>
+                
+                <div class="button-group">
+                    <button type="submit" class="btn submit-btn">Анализировать</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        Титкин Степан, 241-351 | Лабораторная работа №8
+    </footer>
+</body>
+</html>

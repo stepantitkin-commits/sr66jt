@@ -1,0 +1,26 @@
+/* Стили для версии печати */
+body.print-mode {
+    background-color: white;
+    font-size: 12pt;
+}
+
+body.print-mode header {
+    background-color: #ddd !important;
+    color: black !important;
+    border-bottom: 1px solid #999;
+}
+
+body.print-mode footer {
+    background-color: #ddd !important;
+    color: black !important;
+    border-top: 1px solid #999;
+}
+
+body.print-mode .repeat-btn {
+    display: none;
+}
+
+body.print-mode .results {
+    background-color: white;
+    border: 1px solid #ccc;
+}

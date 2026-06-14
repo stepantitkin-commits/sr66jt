@@ -1,0 +1,249 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f4;
+    color: #000;
+    line-height: 1.5;
+}
+
+/* Шапка */
+header {
+    background-color: #1e3a5f;
+    color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.header-top {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    padding: 1rem 2rem;
+}
+
+.logo {
+    height: 60px;
+    width: auto;
+}
+
+.student-info {
+    font-size: 1.2rem;
+    line-height: 1.4;
+}
+
+/* Основной блок */
+main {
+    flex: 1 0 auto;
+    padding: 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+    width: 100%;
+    background-color: #f4f4f4;
+}
+
+.content-wrapper {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    margin-bottom: 2rem;
+    color: #1e3a5f;
+    text-align: center;
+}
+
+/* Форма */
+.test-form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.form-group {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    width: 180px;
+    padding-top: 8px;
+    font-weight: 500;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group select,
+.form-group textarea {
+    flex: 1;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-family: inherit;
+    max-width: 350px;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.checkbox-group {
+    margin-left: 180px;
+}
+
+.checkbox-group label {
+    width: auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+#email-container {
+    margin-left: 180px;
+    margin-bottom: 1rem;
+}
+
+#email-container .form-group {
+    margin-left: 0;
+}
+
+#email-container label {
+    width: 100px;
+}
+
+.submit-btn {
+    margin-left: 180px;
+    padding: 10px 30px;
+    background-color: #1e3a5f;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.submit-btn:hover {
+    background-color: #2a4e7a;
+}
+
+/* Результаты */
+.results {
+    background-color: #f9f9f9;
+    padding: 1.5rem;
+    border-radius: 8px;
+    border-left: 4px solid #1e3a5f;
+    line-height: 1.8;
+}
+
+.repeat-section {
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.repeat-btn {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #1e3a5f;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 1.1rem;
+    border: 2px solid #1e3a5f;
+    transition: all 0.2s;
+}
+
+.repeat-btn:hover {
+    background-color: white;
+    color: #1e3a5f;
+}
+
+/* Подвал */
+footer {
+    flex-shrink: 0;
+    background-color: #1e3a5f;
+    color: #ffffff;
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 1rem;
+}
+
+/* Адаптивность */
+@media (max-width: 700px) {
+    .header-top {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.5rem;
+    }
+    
+    .form-group {
+        flex-direction: column;
+    }
+    
+    .form-group label {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+    
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        width: 100%;
+        max-width: 100%;
+    }
+    
+    .checkbox-group {
+        margin-left: 0;
+    }
+    
+    #email-container {
+        margin-left: 0;
+    }
+    
+    .submit-btn {
+        margin-left: 0;
+        width: 100%;
+    }
+}
+
+/* Режим печати */
+body.print-mode {
+    background-color: white;
+}
+
+body.print-mode .content-wrapper {
+    box-shadow: none;
+    padding: 1rem;
+}
+
+body.print-mode header {
+    background-color: #333;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+}
+
+body.print-mode footer {
+    background-color: #333;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+}
